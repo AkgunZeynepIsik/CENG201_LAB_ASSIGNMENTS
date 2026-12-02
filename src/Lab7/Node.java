@@ -1,6 +1,6 @@
 package Lab7;
 
-public class Node { //node class
+public class Node {
     int data;
     Node next;
 
