@@ -8,17 +8,17 @@ public class QuickSelectKSmallLarge {
     public static int partition(int[] arr, int low, int high) {
 
         // Step 1: Select the last element as the pivot.
-        int pivot = __________________;
+        int pivot =arr[high];
 
         // Step 2: Initialize the position for smaller elements.
-        int i = __________________;
+        int i =low-1;
 
         // Step 3: Traverse the array from low to high - 1.
         for (int j = low; j < high; j++) {
 
             // Step 4: If the current element is smaller than pivot,
             // move it to the left side.
-            if (__________________) {
+            if (arr[j]<pivot) {
 
                 i++;
 
@@ -35,7 +35,7 @@ public class QuickSelectKSmallLarge {
         arr[high] = temp;
 
         // Step 6: Return the pivot's final index.
-        return __________________;
+        return i+1;
     }
 
     // TODO 2: Implement Quickselect.
@@ -43,25 +43,25 @@ public class QuickSelectKSmallLarge {
                                   int high, int targetIndex) {
 
         // Step 1: Repeat while the search range is valid.
-        while (__________________) {
+        while (low<=high) {
 
             // Step 2: Partition the array.
-            int pivotIndex = __________________;
+            int pivotIndex =partition(arr, low, high);
 
             // Step 3: Check whether the pivot is the target.
-            if (__________________) {
+            if (pivotIndex == targetIndex) {
                 return arr[pivotIndex];
             }
 
             // Step 4: If the target is on the left,
             // continue searching the left side.
-            else if (__________________) {
-                high = __________________;
+            else if (targetIndex < pivotIndex) {
+                high =pivotIndex - 1;
             }
 
             // Step 5: Otherwise, search the right side.
             else {
-                low = __________________;
+                low =pivotIndex + 1;
             }
         }
 
@@ -106,8 +106,8 @@ public class QuickSelectKSmallLarge {
                     largestArray, 0, n - 1, largestIndex
             );
 
-            System.out.println("Kth smallest element: " + kthSmallest);
-            System.out.println("Kth largest element: " + kthLargest);
+            System.out.println(k+"th smallest element: " + kthSmallest);
+            System.out.println(k+"th largest element: " + kthLargest);
         }
 
         input.close();

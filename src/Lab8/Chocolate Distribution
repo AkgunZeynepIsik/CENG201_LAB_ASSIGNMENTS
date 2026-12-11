@@ -1,11 +1,16 @@
 QUESTIONS:
 
-Operation Time Complexity Merge Sort ? Examining consecutive groups ?
+Operation                        Time Complexity
+Merge Sort                       O(nlogn)
+Examining consecutive groups     O(n)
 
 Why is Merge Sort O(n log n)?
-Because
+Because it divides the array half recursively log n times and merging the subarrays back together
+at each level takes O(n) time.Combining both gives O(nlogn).
 
 Why is examining the groups O(n)?
+I iterate through the sorted array once using a single loop(0-(n-m)) and calculating the difference
+in each step takes O(1) time which result in O(n) overall.
 
 
 
