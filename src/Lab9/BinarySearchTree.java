@@ -130,48 +130,51 @@ public class BinarySearchTree {
         // Display initial tree with inorder and preorder
         System.out.println("\nInitial BST:");
 
+
         System.out.print("Inorder: ");
+        inorder(root);
 
         System.out.println("\nPreorder: ");
+        preorder(root);
 
         // Case 1: Delete a leaf node (20)
         System.out.print("\n\nEnter a leaf node to delete: ");
         int leafValue = input.nextInt();
 
         // TODO 25: Delete the leaf node.
-        root = __________(root, __________);
+        root =delete(root,leafValue);
 
         System.out.println("After deleting the leaf node:");
         System.out.print("Inorder: ");
-        __________(root);
+        inorder(root);
 
         // Case 2: Delete a node with one child (60)
         System.out.print("\n\n Enter a node with one child to delete: ");
         int oneChildValue = input.nextInt();
 
         // Delete the node with one child.
-        root = __________(root, __________);
+        root =delete(root,oneChildValue);
 
         System.out.println("After deleting the node with one child:");
         System.out.print("Inorder: ");
-        __________(root);
+        inorder(root);
 
         // Case 3: Delete a node with two children (70)
         System.out.print("\n\nEnter a node with two children to delete: ");
         int twoChildrenValue = input.nextInt();
 
         // Delete the node with two children.
-        root = __________(root, __________);
+        root = delete(root,twoChildrenValue);
 
         System.out.println("After deleting the node with two children:");
         System.out.print("Inorder: ");
-        __________(root);
+        inorder(root);
 
         // Display final tree
         System.out.println("\n\n Final BST:");
 
         System.out.print("Preorder: ");
-        __________(root);
+        preorder(root);
 
         input.close();
     }
