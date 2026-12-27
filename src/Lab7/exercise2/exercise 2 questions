@@ -1,0 +1,39 @@
+
+Part D - Time Complexity
+
+Queue - Enqueue (with rear):
+Best Case: O(1)
+Worst Case: O(1)
+
+Queue - Dequeue:
+Best Case: O(1)
+Worst Case: O(1)
+
+Doubly Linked List - Insert at end (with tail):
+Best Case: O(1)
+Worst Case: O(1)
+
+Doubly Linked List - Search by ID:
+Best Case: O(1)
+Worst Case: O(n)
+
+Doubly Linked List - Delete by ID:
+Best Case: O(1)
+Worst Case: O(n)
+
+Selection Sort - Sorting:
+Best Case: O(n^2)
+Worst Case: O(n^2)
+
+Insertion Sort - Sorting:
+Best Case: O(n)
+Worst Case: O(n^2)
+
+
+Q:Why do the sorting algorithms have different complexities?
+
+Selection Sort:
+O(n^2) in all cases, because it always scans the entire remaining unsorted part of the list to find the minimum element, even if the list is already sorted.
+
+Insertion Sort:
+Best case: O(n), because when the list is already sorted, each element is compared only once with its previous element and no swaps or shifts are needed.

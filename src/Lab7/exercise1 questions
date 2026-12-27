@@ -1,0 +1,5 @@
+What would happen if we placed queue2.enqueue(value) before the recursive call?
+The queue would not be reversed; instead, the elements would be copied into queue2 in the same original order (10 -> 20 -> 30 -> 40 -> 50).
+ This happens because each element dequeued from queue1 is immediately enqueued into queue2 instead of waiting for the recursion stack to unwind.
+ What is the time complexity? O(n), where n is the number of elements in the queue.
+ Each element is dequeued once (O(1)) and enqueued once O(1) across n recursive calls
