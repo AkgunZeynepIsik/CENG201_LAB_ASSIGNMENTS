@@ -23,20 +23,24 @@ public class BracketStack {
 
         // TODO 1: Add an element to the top of the stack
         public void push(char value) {
+            Node newNode = new Node(value);
             // connect newNode to the current top
-            top=top.next;
-            top=new Node(value);
+            newNode.next = top;
 
             // update top
+            top = newNode;
 
         }
 
         //  TODO 2: Remove and return the top element
         public char pop() {
+            if(isEmpty()) {
+                return '\0';
+            }
+            char data=top.data;
             top=top.next;
+            return data;
 
-
-            return '(';
             // After saving top.data, the new top should be the node that comes after the current top.
         }
 
@@ -54,11 +58,7 @@ public class BracketStack {
 
         //  TODO 4: Check whether the stack is empty
         public boolean isEmpty() {
-            if(top==null){
-                return true;
-            }
-            // TODO
-            return false;
+            return top == null;
         }
     }
 
