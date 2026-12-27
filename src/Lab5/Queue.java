@@ -1,5 +1,4 @@
 package Lab5;
-
 public class Queue<T> {
 
     private T[] items;
@@ -18,47 +17,63 @@ public class Queue<T> {
 
     public void enqueue(T value) {
         // Step 1 Check whether the queue is full.
+        if (isFull()) {
+            System.out.println("Queue is full!");
+            return;
+        }
 
         // Step 2: Calculate the next rear position.
+        rear++;
 
         // Step 3: Insert the new element into the array.
+        items[rear] = value;
 
         // Step 4: Increase count.
+        count++;
     }
 
     public T dequeue() {
         // TODO: Check whether the queue is empty.
+        if (isEmpty()) {
+            return null;
+        }
 
         // TODO: Store the element at the front position.
+        T removed = items[front];
 
         // TODO: Move front to the next position.
+        front++;
 
         // TODO: Decrease count.
+        count--;
 
         // TODO: Return the removed element.
-        return null ;
+        return removed;
     }
 
     public T peek() {
         // TODO: Check whether the queue is empty.
+        if (isEmpty()) {
+            return null;
+        }
 
         // TODO: Return the front element without removing it.
-        return null;
+        return items[front];
     }
 
     public boolean isEmpty() {
         // TODO: Check whether count is zero.
-        return false;
+        return count == 0;
     }
 
     public boolean isFull() {
         // TODO: Check whether count equals the array capacity.
-        return false;
+        return count == items.length;
     }
 
     public int size() {
         // TODO: Return the number of elements.
-        return 5;
+        return count;
     }
 
     @Override
@@ -81,6 +96,4 @@ public class Queue<T> {
 
         return result.toString();
     }
-
 }
-
