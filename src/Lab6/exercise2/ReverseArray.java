@@ -51,4 +51,4 @@ public class ReverseArray {
 
 //Found the Time complexity and explain: The time complexity is O(n).
 // In each recursive call, the method swaps two elements and
-// moves closer to the middle.The time complexity is O(n).
+// moves closer to the middle because of that the time complexity is O(n).
