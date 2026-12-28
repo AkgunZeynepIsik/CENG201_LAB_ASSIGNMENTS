@@ -1,0 +1,29 @@
+Complete the following table. Write the time complexity of each operation.
+
+/*
+ * Lab 6 - Homework Part A: Operation Complexity Analysis
+ *
+ * Pointers:
+ * - Singly Linked List : head
+ * - Doubly Linked List : head, tail
+ * - Stack              : top
+ * - Queue              : front, rear
+ *
+ * Operation                 | Singly LL | Doubly LL | Stack      | Queue
+ * --------------------------|-----------|-----------|------------|-----------
+ * Insert at beginning       | O(1)      | O(1)      | O(1)       | O(n) / N/A
+ * Insert at end             | O(n)      | O(1)      | O(n) / N/A | O(1)
+ * Delete from beginning     | O(1)      | O(1)      | O(1)       | O(1)
+ * Delete from end           | O(n)      | O(1)      | O(n) / N/A | O(n) / N/A
+ * Access the middle element | O(n)      | O(n)      | O(n)       | O(n)
+ * Search for a value        | O(n)      | O(n)      | O(n)       | O(n)
+ * Peek at first/top element | O(1)      | O(1)      | O(1)       | O(1)
+ *
+ * In normal,stack's and queue's time complexity is O(1) but we forced to travel to all list
+ .So,it become O(n)
+ *
+ * Explanation:
+ * If we do not have a pointer to that place
+ *, we must walk through the
+ * list one by one, so it takes O(n) time.
+ */

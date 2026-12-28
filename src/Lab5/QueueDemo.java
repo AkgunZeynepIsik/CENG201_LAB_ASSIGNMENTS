@@ -47,5 +47,11 @@ public class QueueDemo {
         // Try the code bellow and give an answer to: why does it give an error? and what can you use to add the 11 student to the array?
         //queue.enqueue(students[11]);
         //System.out.println("Queue Size: " + queue.size());
+
+        //In a normal array queue, rear only moves forward. After 10 inserts, rear is already at the end of the array (index 9).
+        // Even when we remove 3 students from the front, rear cannot use the empty spaces at the beginning, so rear++ goes outside the array
+        // and gives an error.
+        // To fix this and add students[11], we can use a circular queue (with % capacity), make the array bigger,
+        // or shift the elements to the left
     }
 }
