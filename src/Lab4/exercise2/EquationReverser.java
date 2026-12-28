@@ -48,3 +48,8 @@ public class EquationReverser {
         return reversed.toString();
     }
 }
+
+
+//why the method is static?
+//reverseEquation()  The method is static because it does not need any object variables from the class
+// It only uses the equation string that we give to it
