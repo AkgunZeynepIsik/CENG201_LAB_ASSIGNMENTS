@@ -14,7 +14,7 @@ public class QueueDemo {
         Queue<String> queue = new Queue<>(10);
 
         // TODO: Insert the first 10 student names into the queue.
-        // Use a for loop.
+
         for (int i = 0; i < 10; i++) {
             queue.enqueue(students[i]);
         }
@@ -30,7 +30,7 @@ public class QueueDemo {
         System.out.println();
 
         // TODO: Remove three students using dequeue().
-        // Display the name of each removed student.
+        //shows the name of removed student
         System.out.println("Removing three students:");
         for (int i = 0; i < 3; i++) {
             System.out.println("Removed: " + queue.dequeue());
@@ -48,7 +48,7 @@ public class QueueDemo {
         //queue.enqueue(students[11]);
         //System.out.println("Queue Size: " + queue.size());
 
-        //In a normal array queue, rear only moves forward. After 10 inserts, rear is already at the end of the array (index 9).
+        //In a array queue, rear only moves forward. After 10 inserts, rear is already at the end of the array (index 9).
         // Even when we remove 3 students from the front, rear cannot use the empty spaces at the beginning, so rear++ goes outside the array
         // and gives an error.
         // To fix this and add students[11], we can use a circular queue (with % capacity), make the array bigger,

@@ -22,7 +22,7 @@ Complete the following table. Write the time complexity of each operation.
  * In normal,stack's and queue's time complexity is O(1) but we forced to travel to all list
  .So,it become O(n)
  *
- * Explanation:
+ *
  * If we do not have a pointer to that place
  *, we must walk through the
  * list one by one, so it takes O(n) time.
